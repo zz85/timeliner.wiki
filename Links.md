@@ -1,0 +1,8 @@
+- https://daybrush.com/scenejs/
+- https://mattdesl.svbtle.com/motion-graphics https://github.com/mattdesl/keytime
+- https://animista.net/play/basic/shadow-drop-2
+- https://www.youtube.com/watch?v=crbeon1tJFA&feature=emb_title
+- https://www.svgator.com/
+- https://www.keyshapeapp.com/blog
+- https://rive.app/
+- https://spiritapp.io/
